@@ -1835,5 +1835,14 @@
     "addresses": [],
     "tags": ["/DMND/"],
     "link": "https://www.dmnd.work/"
+  },
+  {
+    "id": 172,
+    "name": "Bitcoinist",
+    "addresses": [],
+    "tags": [
+      "/Bitcoinist.App/"
+    ],
+    "link": "https://bitcoinist.app/"
   }
 ]

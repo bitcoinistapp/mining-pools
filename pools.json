@@ -603,6 +603,10 @@
         "/pegapool/" : {
             "name" : "PEGA Pool",
             "link" : "https://www.pega-pool.com"
+        },
+        "/Bitcoinist.App/" : {
+            "name" : "Bitcoinist",
+            "link" : "https://bitcoinist.app/"
         }
     },
     "payout_addresses" : {
@@ -1478,6 +1482,7 @@
         "1M1X": "1m1x",
         "OKMINER": "okminer",
         "Titan": "titan",
-        "PEGA Pool": "pegapool"
+        "PEGA Pool": "pegapool",
+        "Bitcoinist": "bitcoinist"
     }
 }
